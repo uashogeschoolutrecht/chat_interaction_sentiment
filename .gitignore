@@ -1,0 +1,11 @@
+.*
+!.gitignore
+
+researchdrive
+scratch
+local-share
+data
+results
+
+analysis_output.log
+conversation_analysis.log
