@@ -80,7 +80,7 @@ sos==4.9.2
 ssh-import-id==5.11
 systemd-python==234
 tqdm==4.67.1
-Twisted==22.1.0
+Twisted==24.7.0rc1
 typing-inspection==0.4.2
 typing_extensions==4.15.0
 tzdata==2025.2
