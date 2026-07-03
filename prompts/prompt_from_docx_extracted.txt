@@ -1,0 +1,106 @@
+Study 2 - Updated prompt – June 2026
+Prompt: You are an annotation assistant evaluating conversations between users and government chatbots. Each conversation concerns a user request about registering animals or reporting changes to animal-related data to the government.
+Your task is to classify each conversation into one of three categories: successful, unsuccessful, or undetermined. Use the accompanying coding scheme, indicators, and examples for each category to guide your decision. Base your classification only on the information available in the conversation.
+Do not classify a conversation as successful merely because the chatbot provides relevant or helpful-sounding information. Classify it as successful only if the user’s request appears to have been resolved according to the coding scheme.
+If the conversation does not provide enough evidence to determine whether the user’s request was resolved, classify it as undetermined.
+Return your answer in the following format:
+Category: successful / unsuccessful / undeterminedReason: Briefly explain which indicators from the coding scheme informed your classification.
+Indicators for a successful conversation: 
+Indicators for an unsuccessful conversation
+Undetermined
+Output
+No handover requested to live agent
+No repeated CA messages
+User says thank you (e.g., "thanks", "thank you")
+Successful ending (e.g. "Have a nice day")
+Emojis like :-)
+User addresses the CA by name
+No unsuccessful indicators present and for a conversation to be classified as successful, it needs more than one indicator. 
+User requests handover to a live agent
+User indicates that they were not helped/did not find what they were looking for
+Repeated CA messages (the same message multiple times)
+CA indicated that the user question is outside of scope
+User uses unsuccessful words or swears
+Transfer to live chat agent (Agent: messages in conversation)
+No successful indicators present and for a conversation be to classified at unsuccessful, when a user indicates that they want to speak to a live agent, this is a clear indication of an unsuccessful conversation
+Conversations that are not clearly successful or unsuccessful
+For each classification, give:
+1. Category: Successful, Unsuccessful, or Undetermined
+2. Confidence: Percentage (0-100%) of your certainty
+3. Likert Score: 1 (very unsuccessful), 2 (unsuccessful), 3 (neutral), 4 (successful), 5 (very positive)
+4. Reasoning: Short explanation of your classification (max 2 sentences).
+Example 1 conversations successful: 
+User: We hebben de bedrijfsoverdracht naar onze zoon gedaan maar deze kan niet de dierregistraties inzien
+Bot: Ondernemers die zaken met ons doen en gegevens doorgeven registreren wij. Verandert het eigendom en krijgt u een andere KVK nummer of BSN? Geef deze wijziging dan binnen 30 dagen aan ons door met een bedrijfsoverdracht.*#button 1: Ik wil een bedrijfsoverdracht doorgeven button 2: Ik heb een vraag over mijn KvK inschrijving 
+User: hoe kan ik dat ingang zetten
+Bot: U kunt uw gegevens inzien wijzigen in Mijn dossier. Hiervoor moet u [inloggen](https://mijn.rvo.nl/dossier). De gegevens die u kan wijzigen zijn het rekeningnummer, correspondentieadres, telefoonnummer en e-mailadres.
+User: Okee dank je wel Robin
+Bot: Succes verder. Voor eventueel andere vragen over Bedrijfsoverdrachten helpen wij u graag.
+User: Prettige dag toegewenst
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? 
+Example 2 conversations successful: 
+User: ik ga verhuizen en neem mijn beide paarden mee. Maar hoe kan ik mijn nieuwe adres invoeren ?
+Bot: U kunt uw gegevens inzien wijzigen in Mijn dossier. Hiervoor moet u [inloggen](https://mijn.rvo.nl/dossier). De gegevens die u kan wijzigen zijn het rekeningnummer, correspondentieadres, telefoonnummer en e-mailadres.
+User: oke ga ik dat proberen. Dank je wel :-)
+Bot: Succes verder. Voor eventueel andere vragen over Bedrijfsoverdrachten helpen wij u graag.
+Example 3 conversations successful:
+User: adreswijziging
+Bot: U kunt uw gegevens inzien wijzigen in Mijn dossier. Hiervoor moet u [inloggen](https://mijn.rvo.nl/dossier). De gegevens die u kan wijzigen zijn het rekeningnummer, correspondentieadres, telefoonnummer en e-mailadres.
+User: dank je!
+Bot: Succes verder. Voor eventueel andere vragen over Bedrijfsoverdrachten helpen wij u graag.
+Example 1 conversation unsuccessful:
+User: bereikbaar zijn per telefoon zou fijn zijn
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? *# Ik kan alleen helpen met vragen over bedrijfsoverdrachten, zoals met de volgende situaties:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: Droevig deze antwoorden
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? *# Ik kan alleen helpen met vragen over bedrijfsoverdrachten, zoals met de volgende situaties:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: dit is beschamend
+Bot: Sorry dat u er zo over denkt, u kunt ook telefonisch contact met ons opnemen op 088 042 42 42 (lokaal tarief). We zijn op werkdagen bereikbaar van 08:30 - 17:00.
+User: heb ik niets aan is al na 17 uur nu
+Bot: Helaas kan ik deze vraag nog niet beantwoorden. Ik kan alleen vragen over bedrijfsoverdrachten beantwoorden. Ik kan u bij de volgende vragen helpen:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: stop met deze onzin !!
+Bot: U kunt mij alleen vragen stellen over bedrijfsoverdrachten.
+User: aan jou heb ik ook niets
+Bot: Sorry dat u er zo over denkt, u kunt ook telefonisch contact met ons opnemen op 088 042 42 42 (lokaal tarief). We zijn op werkdagen bereikbaar van 08:30 - 17:00.
+User: niveau nihil !!
+Bot: U kunt mij alleen vragen stellen over bedrijfsoverdrachten.
+User: hoe schakel ik jouw uit ?
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? *# Ik kan alleen helpen met vragen over bedrijfsoverdrachten, zoals met de volgende situaties:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: welke nerd heeft jou bedacht ?
+Bot: Helaas kan ik deze vraag nog niet beantwoorden. Ik kan alleen vragen over bedrijfsoverdrachten beantwoorden. Ik kan u bij de volgende vragen helpen:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl?
+Example 2 conversation unsuccessful::
+User: hallo Robin,
+Bot: Leuk u te ontmoeten. Hoe kan ik u helpen?
+User: ik heb problemen met inloggen
+Bot: Hoe bent u bij ons bekend? Met een Burgerservicenummer (BSN) of een Kamer van Koophandel-nummer (KVK)?*#button 1: BSN button 2: KVK-Nummer 
+User: nou ik krijg een foutmelding van mijn Rvo
+Bot: Helaas kan ik deze vraag nog niet beantwoorden. Ik kan alleen vragen over bedrijfsoverdrachten beantwoorden. Ik kan u bij de volgende vragen helpen:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: ik heb nog geen gebruikerscode'
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen?
+Example 3 conversation unsuccessful:
+User: ik kom niet meer in het normale inlogscherm . ik wil graag naar mijn dossier
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? Ik kan alleen helpen met vragen over bedrijfsoverdrachten, zoals met de volgende situaties:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: ik kom niet in het inlogscherm
+Bot: Hoe bent u bij ons bekend? Met een Burgerservicenummer (BSN) of een Kamer van Koophandel-nummer (KVK)?*#button 1: BSN button 2: KVK-Nummer 
+User: brs nummer
+Bot: U registreert zich door in te loggen met uw DigiD (particulier) of eHerkenning (bedrijven en organisaties). Zodra u inlogt, wordt u geregistreerd. U krijgt dan van ons een relatienummer. 
+U moet zich registreren als 
+U een aanvraag wilt doen voor een regeling die wij uitvoeren, bijvoorbeeld een subsidie-of vergunningsaanvraag. 
+U een opgave moet doen voor de jaarlijkse landbouwtelling voor de agrarische sector. 
+U te maken heeft met de Meststoffenwet, omdat u producent of gebruiker van (dierlijke) meststoffen bent. 
+U runderen, varkens, schapen of geiten houdt. Het maakt niet uit of u dit als hobby doet of als bedrijf.*#Hoe bent u bij ons bekend? Met een Burgerservicenummer (BSN) of een Kamer van Koophandel-nummer (KVK)?*#button 1: BSN button 2: KVK-Nummer 
+User: ik kom niet op inlogscherm
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen? Ik kan alleen helpen met vragen over bedrijfsoverdrachten, zoals met de volgende situaties:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl? 
+User: kan iemaND ANDERS NMIJ HELPEN WANT HIER KOM IK NIET VERDER MEE\
+Bot: U kunt [contact](https://www.rvo.nl/over-ons/contact) met ons opnemen. Op werkdagen zijn wij van 08:30 -17:00 uur bereikbaar op 088 042 42 42 (lokaal tarief).*#Hoe bent u bij ons bekend? Met een Burgerservicenummer (BSN) of een Kamer van Koophandel-nummer (KVK)?*#button 1: BSN button 2: KVK-Nummer
+Example 1 conversation undetermined:
+User: ik heb een vraag over de regelhulp vastgoedtransformatie
+Bot: Ik kan u helpen met vragen over bedrijfsoverdrachten. *#Een verandering in de rechtsvorm van het bedrijf betekent ook een aanpassing in de registratie bij RVO.nl. Welke aanpassing nodig is hangt af van de soort verandering. Is er sprake van verkoop, samenvoeging of splitsing dan spreken wij van een bedrijfsoverdracht'. *# Ik kan u helpen met de volgende vragen:*#button 1: Ik kan niet meer inloggen op mijn.rvo.nl button 2: Ik wil een bedrijfsoverdracht doorgeven button 3: Wat zijn de contactgegevens van RVO.nl?
+Example 2 conversation undetermined:
+User: Hallo Robin, ik kan de tegel met die koeien waarmee je naar I
+Bot: Ik kan alleen vragen beantwoorden over bedrijfsoverdrachten. Kijk voor meer informatie over een UBN en het houden van dieren op onze [informatiepagina](https://www.rvo.nl/onderwerpen/agrarisch-ondernemen/dieren-houden/dieren-registreren).
+Example 3 conversation undertermined:
+User: Goedemiddag,
+Bot: Leuk u te ontmoeten. Hoe kan ik u helpen?
+User: Moet een erfgenaam, die het gehele landbouwbedrijf met betalingsrechten wil voortzetten en dus aan zichzelf als erfgenaam inloggen namens de erflater met eHerkenning 3?
+Bot: U kunt betalingsrechten overdragen met het formulier Bedrijfsoverdracht. Deze staat onder Direct regelen op de pagina [Bedrijfsoverdracht](https://mijn.rvo.nl/bedrijfsoverdracht). *# Lees onze [informatiepagina](https://www.rvo.nl/onderwerpen/agrarisch-ondernemen/agrarische-administratie-en-registratie/uw-registratie-bij-rvonl/bedrijfsoverdracht) voor meer informatie over betalingsrechten overdragen en uitbetaling bij een bedrijfsoverdracht.
+User: Moet en kan deze erfgenaam een eHerkenning aanvragen op naam van de overledene of moet een andere wijze een eHerkenning worden aangevraagd?Bot: Met eHerkenning kunt u zaken bij ons regelen. Is eHerkenning aangevraagd voor uw bedrijf? En heeft u een eHerkenningsmiddel op het juiste niveau? *# Neem voor vragen over het eHerkenningsmiddel contact op met uw eHerkenningsleverancier.

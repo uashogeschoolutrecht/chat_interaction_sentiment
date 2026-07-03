@@ -9,3 +9,6 @@ results
 
 analysis_output.log
 conversation_analysis.log
+
+output_*
+sample_data

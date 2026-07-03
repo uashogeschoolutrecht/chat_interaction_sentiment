@@ -1,0 +1,47 @@
+Voorbeelden ter calibratie:
+
+Voorbeeld Successful 1:
+User: We hebben de bedrijfsoverdracht naar onze zoon gedaan maar deze kan niet de dierregistraties inzien
+Bot: Ondernemers die zaken met ons doen en gegevens doorgeven registreren wij. Verandert het eigendom en krijgt u een andere KVK nummer of BSN? Geef deze wijziging dan binnen 30 dagen aan ons door met een bedrijfsoverdracht.
+User: hoe kan ik dat ingang zetten
+Bot: U kunt uw gegevens inzien wijzigen in Mijn dossier. Hiervoor moet u inloggen op mijn.rvo.nl/dossier.
+User: Okee dank je wel Robin
+Bot: Succes verder. Voor eventueel andere vragen over Bedrijfsoverdrachten helpen wij u graag.
+User: Prettige dag toegewenst
+
+Voorbeeld Successful 2:
+User: ik ga verhuizen en neem mijn beide paarden mee. Maar hoe kan ik mijn nieuwe adres invoeren?
+Bot: U kunt uw gegevens inzien wijzigen in Mijn dossier. Hiervoor moet u inloggen op mijn.rvo.nl/dossier.
+User: oke ga ik dat proberen. Dank je wel :-)
+Bot: Succes verder. Voor eventueel andere vragen over Bedrijfsoverdrachten helpen wij u graag.
+
+Voorbeeld Unsuccessful 1:
+User: bereikbaar zijn per telefoon zou fijn zijn
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen?
+User: Droevig deze antwoorden
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen. Wilt u de vraag anders stellen?
+User: dit is beschamend
+Bot: Sorry dat u er zo over denkt, u kunt ook telefonisch contact met ons opnemen.
+User: heb ik niets aan is al na 17 uur nu
+Bot: Helaas kan ik deze vraag nog niet beantwoorden.
+User: stop met deze onzin !!
+
+Voorbeeld Unsuccessful 2:
+User: hallo Robin,
+Bot: Leuk u te ontmoeten. Hoe kan ik u helpen?
+User: ik heb problemen met inloggen
+Bot: Hoe bent u bij ons bekend? Met BSN of KVK?
+User: nou ik krijg een foutmelding van mijn Rvo
+Bot: Helaas kan ik deze vraag nog niet beantwoorden.
+User: ik heb nog geen gebruikerscode
+Bot: Sorry, ik ben als Virtuele Assistent nog aan het leren en heb u niet goed begrepen.
+
+Voorbeeld Undetermined 1:
+User: ik heb een vraag over de regelhulp vastgoedtransformatie
+Bot: Ik kan u helpen met vragen over bedrijfsoverdrachten.
+
+Voorbeeld Undetermined 2:
+User: Hallo Robin, ik kan de tegel met die koeien waarmee je naar I
+Bot: Ik kan alleen vragen beantwoorden over bedrijfsoverdrachten.
+
+Gebruik deze voorbeelden alleen als leidraad. Classificeer op basis van het actuele gesprek.
